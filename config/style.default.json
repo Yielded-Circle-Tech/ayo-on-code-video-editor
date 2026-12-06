@@ -1,0 +1,57 @@
+{
+  "first_run_done": false,
+  "speed": 1.0,
+  "pauses": "balanced",
+  "pause_presets": {
+    "relaxed": {
+      "limit": 0.6,
+      "gap": 0.3
+    },
+    "balanced": {
+      "limit": 0.35,
+      "gap": 0.15
+    },
+    "tight": {
+      "limit": 0.2,
+      "gap": 0.12
+    }
+  },
+  "start_pad": 0.05,
+  "end_pad": 0.3,
+  "fillers": "cut",
+  "retakes": "ask",
+  "loudness": "leave",
+  "draft_first": false,
+  "reference": "skip",
+  "accuracy": "auto",
+  "fit": "fill",
+  "captions": {
+    "mode": "on",
+    "position": "lower",
+    "size": "medium",
+    "words_per_card": 3,
+    "font": "Poppins",
+    "font_file": "assets/fonts/Poppins-Bold.ttf",
+    "uppercase": false,
+    "text_colour": "#FFFFFF",
+    "highlight_colour": null,
+    "outline_colour": "#000000",
+    "box_colour": "#000000",
+    "positions": {
+      "bottom": 0.76,
+      "lower": 0.66,
+      "middle": 0.5,
+      "upper": 0.22
+    },
+    "sizes": {
+      "small": 96,
+      "medium": 118,
+      "large": 140
+    }
+  },
+  "storyboard": false,
+  "brand_colour": null,
+  "effects": [],
+  "learned_from": null,
+  "reference_checked": null
+}

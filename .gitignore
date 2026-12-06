@@ -1,0 +1,79 @@
+# Python
+__pycache__/
+*.py[codz]
+*$py.class
+.pytest_cache/
+
+# Secrets and local environments
+.env
+.envrc
+.venv
+env/
+venv/
+
+# Logs
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
+
+# ---------------------------------------------------------------
+# Ayo on Code Video Editor
+# ---------------------------------------------------------------
+# Videos never go to GitHub (one exception: tests/sample.mp4, below).
+*.mp4
+*.MP4
+*.mov
+*.MOV
+*.m4v
+*.mkv
+*.webm
+*.avi
+*.3gp
+*.mts
+*.m2ts
+*.wmv
+*.flv
+*.m4a
+*.wav
+
+# User folders: keep the folder (.gitkeep), ignore everything inside.
+# Written per folder, because git cannot re-include a file inside an ignored folder.
+input/raw/*
+!input/raw/.gitkeep
+input/style/*
+!input/style/.gitkeep
+# The user's own downloaded sounds: never committed, never in the zip. The folder is made when needed.
+input/sounds/
+# The user's own b-roll clips: never committed, never in the zip. The folder is made when needed.
+input/broll/
+output/*
+!output/.gitkeep
+
+# Working files, local tests, model downloads
+work/
+tests/local/
+models/
+.venv/
+# the small models that ship with the effects
+!scripts/effects/vibha/models/
+
+# Private and local notes
+reference/
+notes/
+*.local.md
+progress.md
+
+# The one allowed video: the small synthetic test clip
+!tests/sample.mp4
+
+# Each user's own settings (made from the .default files on first use), so "git pull" never conflicts
+config/style.json
+config/words.txt
+
+# Skills: only ours are ever committed
+.claude/skills/*
+!.claude/skills/ayo-edit/
+!.claude/skills/ayo-setup/
+.claude/settings.local.json

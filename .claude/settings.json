@@ -1,0 +1,26 @@
+{
+  "model": "sonnet",
+  "permissions": {
+    "allow": [
+      "Bash(bash scripts/start.sh*)",
+      "Bash(.venv/Scripts/python.exe scripts/*)",
+      "Bash(./.venv/Scripts/python.exe scripts/*)",
+      "Bash(.venv\\Scripts\\python.exe scripts\\*)",
+      "Bash(.venv/bin/python scripts/*)",
+      "Bash(./.venv/bin/python scripts/*)",
+      "Bash(powershell -NoProfile -ExecutionPolicy Bypass -File scripts/doctor.ps1*)",
+      "Bash(bash scripts/doctor.sh*)"
+    ],
+    "deny": [
+      "Read(**/*.mp4)",
+      "Read(**/*.mov)",
+      "Read(**/*.m4v)",
+      "Read(**/*.mkv)",
+      "Read(**/*.webm)",
+      "Read(**/*.avi)",
+      "Read(**/*.3gp)",
+      "Read(**/*.wav)",
+      "Read(**/*.m4a)"
+    ]
+  }
+}

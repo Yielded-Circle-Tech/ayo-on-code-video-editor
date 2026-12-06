@@ -1,0 +1,21 @@
+# Your words. Edit this file any time. Lines starting with # are notes.
+#
+# [protect]  Small words that are part of how you speak. They are never cut,
+#            and never cut away from the word before them. Whisper often misses
+#            them, so the editor listens for them in the sound.
+# [names]    Your names, brands and products. They help Whisper hear them,
+#            and they are always shown to you for checking.
+# [fix]      Spellings to fix every time. Write: what Whisper writes = what you want
+
+[protect]
+o
+oh
+abi
+sha
+ehn
+
+[names]
+# Example: Mama Put Kitchen
+
+[fix]
+# Example: whats app = WhatsApp

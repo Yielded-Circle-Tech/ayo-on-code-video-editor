@@ -1,0 +1,26 @@
+Ayo on Code Free Licence
+Ayo on Code Video Editor
+Copyright (c) 2026 Yielded Circle Tech. All rights reserved.
+
+You may use this editor for free to edit your own videos,
+for personal or business use. You may change the settings
+and files on your own computer for your own use.
+
+You may not:
+- share, upload or send these files to anyone else, in full or in part
+- sell or rent them, or put them inside a paid product
+- use them to edit videos for other people as a paid service
+- remove or change the credits or this licence
+
+Anyone who wants a copy can get their own free copy from Ayo on Code.
+
+Other parts:
+The effects in scripts/effects/vibha are by Vibha Ramprakash, under the
+MIT License (see scripts/effects/vibha/LICENSE).
+The Poppins font uses the SIL Open Font License (assets/fonts/OFL.txt).
+Tools installed during setup, such as Python, FFmpeg and faster-whisper,
+have their own licences.
+
+No warranty:
+This editor is given "as is", with no warranty of any kind.
+Use it at your own risk.

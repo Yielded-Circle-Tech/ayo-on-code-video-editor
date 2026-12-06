@@ -1,0 +1,5 @@
+# Extra parts for "Clean edit + effects". Setup installs them only after its own yes.
+# About 50 MB to download. opencv-python-headless runs the person tracking, so mediapipe
+# (which sends usage data) is not needed.
+opencv-python-headless==5.0.0.93
+pillow==13.0.0
